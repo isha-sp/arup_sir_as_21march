@@ -1,0 +1,98 @@
+/* Form Container */
+.form-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Form Inputs */
+  .form-container input,
+  .form-container select,
+  .form-container textarea {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+  }
+  
+  /* Error Messages */
+  .error {
+    color: rgb(184, 131, 131);
+    font-size: 8px;
+  }
+  
+  /* Radio Button Group */
+  .radio-group {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  }
+  
+  /* Profile Picture Preview */
+  .profile-preview {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-top: 10px;
+    object-fit: cover;
+  }
+  
+
+/* General Container */
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Employee Table */
+.employee-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.employee-table th, .employee-table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.employee-table th {
+    background-color: #000f0c;
+    color: white;
+}
+
+/* Button Group */
+.button-group {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+/* Buttons */
+.add-btn, .view-btn, .update-btn, .delete-btn {
+    text-decoration: none;
+    padding: 8px 12px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.add-btn { background: rgb(171, 182, 20); color: rgb(0, 38, 165); }
+.view-btn { background: rgb(255, 153, 0); color: white; }
+.update-btn { background: rgb(114, 115, 158); color: white; } /* Style for Update button */
+.delete-btn { background: rgb(192, 99, 99); color: white; }
+
+.view-btn:hover { background: rgb(109, 68, 6); }
+.update-btn:hover { background: rgb(54, 9, 97); }
+.delete-btn:hover { background: darkred; }
+.add-btn:hover { background: darkgreen; }
